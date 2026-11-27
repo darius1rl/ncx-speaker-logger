@@ -6,6 +6,13 @@ A standalone packet Logger for **NosTale** that captures trade chat and item lin
 
 ---
 
+⚠️ Project Status: Abandoned / No Longer Maintained
+
+This project is currently functional and may still work as intended, but development has been discontinued. The repository is now considered abandoned, and no further updates, feature additions, bug fixes, or support are guaranteed.
+
+The project remains available for anyone who wishes to use, explore, or fork it. Use it at your own discretion, as compatibility with future updates or dependencies is not guaranteed.
+
+---
 ## Features
 
 - **sayt** - captures all global chat messages and posts them to Discord
